@@ -159,7 +159,11 @@ Tab:CreateToggle({
       V=loadstring(game:HttpGet("https://pastefy.app/DHyT4Zoi/raw"))()
       end,
    })
-
+local Button = Tab:CreateButton({
+      Name = "FrostWare",
+      Callback = function(a)
+      a=loadstring(game:HttpGet("https://raw.githubusercontent.com/Jake-Brock/Scripts/main/Fw%20SAB.lua",true))()
+   })
    -- Visuals Tab (with unchanged "ESP" button name)
    local Tab = Window:CreateTab("Visuals", 4483362458)
 
